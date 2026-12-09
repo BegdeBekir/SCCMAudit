@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sccmaudit"
+version = "1.0.0"
+description = "Find the SCCM site systems from Active Directory (or take them as targets), work out their roles, version and support status, and report the misconfigurations that turn Configuration Manager into a domain takeover: packages downloadable anonymously, an AdminService that accepts relayed NTLM, PXE media, site systems without SMB signing, a writable System Management container and push / network access accounts in Domain Admins."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "sccm", "mecm", "configmgr", "active-directory", "pxe", "ntlm-relay", "misconfiguration-manager"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/SCCMAudit"
+Issues = "https://github.com/BegdeBekir/SCCMAudit/issues"
+
+[project.scripts]
+sccmaudit = "sccmaudit.cli:main"
+
+[tool.setuptools]
+packages = ["sccmaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
