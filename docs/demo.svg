@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="528" viewBox="0 0 988 528" role="img" aria-label="sccmaudit — network lab (Samba AD + services)">
+<rect width="988" height="528" rx="10" fill="#0d1117"/>
+<rect width="988" height="30" rx="10" fill="#161b22"/><rect y="20" width="988" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="494" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">sccmaudit — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">sccmaudit --from scan.json -u auditor -p '***' -d lab.local</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">HOST        KIND          NAME              DETAIL                                                        STATUS</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">----------  ------------  ----------------  ------------------------------------------------------------  --------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">10.77.0.10  site server   sccm01.lab.local  full control on CN=System Management (site server account)    info</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">10.77.0.10  site (AD)     PS1               SMS-Site-PS1                                                  info</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">10.77.0.10  mp (AD)       sccm01.lab.local  published management point, site PS1 — attributes not reada…  info</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">10.77.0.10  account       svc_sccm_push     SCCM client push installation account                         privileged</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">10.77.0.20  mp            sccm01.lab.local  site PS1, 2309 (build 9122); MPs listed: sccm01.lab.local     out-of-support</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">10.77.0.20  dp            sccm01.lab.local  anonymous package listing: 3 package(s)                       weak</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">10.77.0.20  http          sccm01.lab.local  /ccm_system_windowsauth accepts Negotiate/NTLM over plain H…  info</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">10.77.0.20  adminservice  sccm01.lab.local  AdminService on 443 accepts Negotiate/NTLM                    weak</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">10.77.0.20  shares        sccm01.lab.local  public, finance, private, SMS_PS1, SCCMContentLib$, REMINST   info</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">10.77.0.20  pxe           sccm01.lab.local  TFTP answers (PXE boot)                                       weak</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">10.77.0.20  roles         sccm01.lab.local  management point, distribution point, SMS provider, site se…  info</tspan></text>
+<text x="20" y="341"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET          FINDING</tspan></text>
+<text x="20" y="359"><tspan fill="#484f58">--------  --------------  --------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="377"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:389  Non-site-server principals can write CN=System Management</tspan></text>
+<text x="20" y="395"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:389  SCCM-looking service accounts are domain admins</tspan></text>
+<text x="20" y="413"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:80   Configuration Manager 2309 (build 9122) is out of support</tspan></text>
+<text x="20" y="431"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:80   Management point possibly vulnerable to CVE-2024-43468 (unauthenticated SQL injection)</tspan></text>
+<text x="20" y="449"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:80   Distribution point lists its packages anonymously</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  SMB signing not required on an SCCM site system</tspan></text>
+<text x="20" y="485"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.20:69   PXE boot offered by an SCCM distribution point</tspan></text>
+<text x="20" y="503"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.20:443  SMS Provider AdminService accepts NTLM</tspan></text>
+</g>
+</svg>

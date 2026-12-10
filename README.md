@@ -4,6 +4,10 @@
 
 **Find the SCCM site systems from Active Directory (or take them as targets), work out their roles, version and support status, and report the misconfigurations that turn Configuration Manager into a domain takeover: packages downloadable anonymously, an AdminService that accepts relayed NTLM, PXE media, site systems without SMB signing, a writable System Management container and push / network access accounts in Domain Admins.**
 
+![SCCMAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Configuration Manager runs code as SYSTEM on every managed machine, so its weak spots are domain weak spots. The
 checks follow the Misconfiguration Manager catalogue (RECON / CRED / ELEVATE / TAKEOVER) where they can be judged
 without touching the site:
